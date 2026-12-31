@@ -1,0 +1,32 @@
+pipeline:
+  name: "dataforge"
+  version: "1.0.0"
+
+  approval:
+    mode: "interactive"
+    save_state: true
+    state_dir: "state"
+
+  domain_detection:
+    use_llm: false
+    confidence_threshold: 0.6
+
+  processing:
+    missing_threshold_drop: 0.9
+    missing_threshold_impute: 0.5
+    outlier_method: "iqr"
+    outlier_threshold: 1.5
+    scaling_method: "robust"
+    max_cardinality_onehot: 50
+
+  output:
+    formats: ["parquet", "csv"]
+    partition_by: "date"
+    generate_report: true
+    report_dir: "exports/reports"
+    dashboard_dir: "exports/dashboard"
+    frontend_dir: "exports/frontend"
+
+  logging:
+    level: "INFO"
+    file: "pipeline.log"

@@ -1,0 +1,76 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dataforge"
+version = "1.0.0"
+description = "Enterprise data pipeline: CSV → Trusted Data Products"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Your Name", email = "you@example.com"}]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "pandas>=2.1",
+    "numpy>=1.26",
+    "pyyaml>=6.0",
+    "typer[all]>=0.9",
+    "rich>=13.7",
+    "pydantic>=2.5",
+    "pydantic-settings>=2.1",
+    "great-expectations>=0.18",
+    "jinja2>=3.1",
+    "charset-normalizer>=3.3",
+    "python-dateutil>=2.8",
+    "pyarrow>=14.0",
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+    "ruff>=0.1",
+    "mypy>=1.7",
+    "ipykernel>=6.27",
+    "jupyter>=1.0",
+]
+
+[project.scripts]
+dataforge = "pipeline.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["pipeline*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+lint.select = ["E", "F", "I", "W", "UP", "B", "C4", "PTH", "T20"]
+# PTH123: builtin open() is fine alongside Path APIs — project-wide style choice
+lint.ignore = ["E501", "B008", "PTH123"]
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+# Legacy modules predate strict typing; enforce on new code via review
+disallow_untyped_defs = false
+# Third-party packages without type stubs (great_expectations, charset_normalizer)
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-v --tb=short"
+filterwarnings = [
+    "ignore::UserWarning:pandas.*",
+    "ignore::FutureWarning",
+]
