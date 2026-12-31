@@ -1,0 +1,31 @@
+# Version control
+.git
+.gitignore
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+.venv/
+venv/
+
+# Data & outputs (mounted as volumes at runtime)
+data/
+exports/
+state/
+*.log
+
+# Dev artifacts
+notebooks/
+tests/
+.DS_Store
+Makefile
+docker-compose.yml
+.github/
+*.ipynb

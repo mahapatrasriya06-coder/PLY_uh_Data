@@ -32,7 +32,7 @@ class DataQualityTestsStep(BaseStep):
 
         # Uniqueness: percentage of unique values per column
         if "uniqueness" in test_types:
-            unique_pcts = df.nunique() / len(df) * 100
+            unique_pcts = df.nunique() / len(df) * 100 if len(df) > 0 else df.nunique() * 0
             for col in df.columns:
                 results.append(f"uniqueness {col}: {unique_pcts[col]:.1f}% unique")
 

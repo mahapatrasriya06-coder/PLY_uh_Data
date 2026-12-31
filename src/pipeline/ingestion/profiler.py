@@ -221,7 +221,7 @@ class Profiler:
         if len(numeric_cols) > 1:
             profile.correlations = compute_correlations(sample_df[numeric_cols], self.correlation_threshold)
         profile.duplicate_rows = int(df.duplicated().sum())
-        profile.duplicate_pct = profile.duplicate_rows / len(df) * 100
+        profile.duplicate_pct = profile.duplicate_rows / len(df) * 100 if len(df) > 0 else 0.0
         profile.quality_score, profile.quality_issues = compute_quality(profile)
         logger.info(f"Profile complete: quality_score={profile.quality_score:.1f}/100")
         return profile
@@ -229,7 +229,7 @@ class Profiler:
     def _profile_column(self, series: pd.Series, sample: pd.Series | None = None) -> ColumnProfile:
         s = series.dropna()
         null_count = int(series.isna().sum())
-        null_pct = null_count / len(series) * 100
+        null_pct = null_count / len(series) * 100 if len(series) > 0 else 0
         unique_count = int(s.nunique())
         unique_pct = unique_count / len(s) * 100 if len(s) > 0 else 0
         inferred_type = infer_type(series)

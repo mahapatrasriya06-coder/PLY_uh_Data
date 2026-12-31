@@ -1,0 +1,151 @@
+date,account_id,amount,transaction_type,category,merchant
+2024-01-01,ACCT0000,-318.61,transfer,groceries,Store A
+2024-01-02,ACCT0002,296.34,transfer,entertainment,Store B
+2024-01-03,ACCT0012,201.71,deposit,entertainment,Online
+2024-01-04,ACCT0018,-10.64,debit,entertainment,Store A
+2024-01-05,ACCT0010,-370.7,deposit,utilities,Online
+2024-01-06,ACCT0019,-329.45,deposit,salary,Store A
+2024-01-07,ACCT0013,-256.69,debit,salary,Store C
+2024-01-08,ACCT0018,-146.1,credit,salary,Store A
+2024-01-09,ACCT0005,167.84,deposit,salary,Store A
+2024-01-10,ACCT0019,446.22,debit,salary,Store A
+2024-01-11,ACCT0006,0.0,debit,groceries,Store A
+2024-01-12,ACCT0019,0.0,credit,utilities,Store C
+2024-01-13,ACCT0010,0.0,credit,salary,Store A
+2024-01-14,ACCT0010,354.44,credit,entertainment,Store B
+2024-01-15,ACCT0013,-317.18,transfer,entertainment,Store C
+2024-01-16,ACCT0005,-194.44,deposit,groceries,Store C
+2024-01-17,ACCT0006,488.55,debit,utilities,Store C
+2024-01-18,ACCT0008,418.76,transfer,salary,Store A
+2024-01-19,ACCT0005,155.37,debit,salary,Store A
+2024-01-20,ACCT0008,-489.48,credit,groceries,Store A
+2024-01-21,ACCT0012,387.88,credit,utilities,Online
+2024-01-22,ACCT0002,-236.27,deposit,salary,Store C
+2024-01-23,ACCT0003,-58.02,deposit,groceries,Store C
+2024-01-24,ACCT0002,-45.71,credit,utilities,Online
+2024-01-25,ACCT0008,-148.47,credit,entertainment,Store C
+2024-01-26,ACCT0007,-142.39,credit,entertainment,Store A
+2024-01-27,ACCT0003,188.53,debit,utilities,Store B
+2024-01-28,ACCT0008,-419.62,deposit,entertainment,Store A
+2024-01-29,ACCT0019,-385.38,transfer,utilities,Store B
+2024-01-30,ACCT0016,-364.45,deposit,groceries,Online
+2024-01-31,ACCT0019,344.14,credit,utilities,Store B
+2024-02-01,ACCT0009,-302.89,credit,utilities,Store A
+2024-02-02,ACCT0015,-51.45,debit,salary,Store C
+2024-02-03,ACCT0007,375.74,deposit,groceries,Online
+2024-02-04,ACCT0016,467.37,debit,salary,Online
+2024-02-05,ACCT0009,-183.27,deposit,utilities,Store A
+2024-02-06,ACCT0018,181.94,credit,utilities,Store B
+2024-02-07,ACCT0009,485.2,credit,entertainment,Online
+2024-02-08,ACCT0001,69.24,transfer,groceries,Store B
+2024-02-09,ACCT0016,-357.71,credit,salary,Store B
+2024-02-10,ACCT0018,275.86,deposit,entertainment,Online
+2024-02-11,ACCT0019,241.58,debit,groceries,Store B
+2024-02-12,ACCT0007,240.76,debit,utilities,Store B
+2024-02-13,ACCT0007,-151.03,deposit,groceries,Store C
+2024-02-14,ACCT0018,-203.03,transfer,groceries,Online
+2024-02-15,ACCT0005,239.04,deposit,entertainment,Store B
+2024-02-16,ACCT0010,-142.47,debit,groceries,Store A
+2024-02-17,ACCT0009,240.21,deposit,salary,Online
+2024-02-18,ACCT0015,359.14,credit,utilities,Store C
+2024-02-19,ACCT0012,-280.69,debit,utilities,Store C
+2024-02-20,ACCT0015,-432.37,credit,salary,Store C
+2024-02-21,ACCT0013,-325.64,deposit,utilities,Store C
+2024-02-22,ACCT0004,-401.41,debit,salary,Online
+2024-02-23,ACCT0010,462.88,debit,salary,Store B
+2024-02-24,ACCT0011,-294.92,transfer,entertainment,Store C
+2024-02-25,ACCT0017,-102.45,deposit,entertainment,Store B
+2024-02-26,ACCT0000,-476.83,deposit,salary,Online
+2024-02-27,ACCT0008,136.15,transfer,groceries,Store C
+2024-02-28,ACCT0012,168.96,transfer,utilities,Online
+2024-02-29,ACCT0004,135.53,transfer,utilities,Store B
+2024-03-01,ACCT0005,83.86,deposit,salary,Store C
+2024-03-02,ACCT0005,-375.57,transfer,groceries,Store B
+2024-03-03,ACCT0012,-209.16,transfer,utilities,Store B
+2024-03-04,ACCT0000,332.78,credit,salary,Store A
+2024-03-05,ACCT0004,319.1,credit,groceries,Online
+2024-03-06,ACCT0003,-488.18,deposit,utilities,Store A
+2024-03-07,ACCT0004,-225.54,transfer,groceries,Online
+2024-03-08,ACCT0011,-154.13,transfer,salary,Store B
+2024-03-09,ACCT0004,-230.18,credit,utilities,Store A
+2024-03-10,ACCT0007,202.11,transfer,entertainment,Online
+2024-03-11,ACCT0016,372.79,credit,entertainment,Online
+2024-03-12,ACCT0004,278.01,deposit,utilities,Store A
+2024-03-13,ACCT0016,168.48,debit,groceries,Store B
+2024-03-14,ACCT0000,481.05,transfer,entertainment,Store C
+2024-03-15,ACCT0007,-405.49,transfer,utilities,Store A
+2024-03-16,ACCT0004,274.28,deposit,salary,Store A
+2024-03-17,ACCT0019,-481.11,deposit,groceries,Online
+2024-03-18,ACCT0005,-335.35,deposit,utilities,Online
+2024-03-19,ACCT0008,225.78,credit,entertainment,Store B
+2024-03-20,ACCT0014,11.22,debit,utilities,Store A
+2024-03-21,ACCT0013,-489.28,deposit,utilities,Store B
+2024-03-22,ACCT0010,-185.31,debit,salary,Online
+2024-03-23,ACCT0008,-245.82,transfer,entertainment,Store C
+2024-03-24,ACCT0015,107.61,debit,utilities,Store C
+2024-03-25,ACCT0014,387.53,debit,entertainment,Store C
+2024-03-26,ACCT0018,77.22,credit,groceries,Store C
+2024-03-27,ACCT0016,-356.26,credit,entertainment,Store C
+2024-03-28,ACCT0012,41.68,transfer,groceries,Store C
+2024-03-29,ACCT0009,476.68,deposit,salary,Store C
+2024-03-30,ACCT0017,479.62,credit,salary,Store A
+2024-03-31,ACCT0014,474.05,transfer,utilities,Online
+2024-04-01,ACCT0001,-58.28,transfer,entertainment,Store B
+2024-04-02,ACCT0005,-189.36,transfer,groceries,Store C
+2024-04-03,ACCT0009,429.56,credit,salary,Online
+2024-04-04,ACCT0001,308.25,deposit,entertainment,Store A
+2024-04-05,ACCT0000,-441.53,debit,utilities,Online
+2024-04-06,ACCT0001,-199.93,transfer,salary,Online
+2024-04-07,ACCT0014,-273.26,credit,salary,Online
+2024-04-08,ACCT0007,-96.82,transfer,salary,Online
+2024-04-09,ACCT0004,69.26,debit,utilities,Online
+2024-04-10,ACCT0019,383.74,deposit,salary,Store B
+2024-04-11,ACCT0019,-92.05,deposit,salary,Online
+2024-04-12,ACCT0009,-298.18,transfer,entertainment,Store B
+2024-04-13,ACCT0005,265.34,deposit,groceries,Online
+2024-04-14,ACCT0001,378.22,deposit,salary,Store A
+2024-04-15,ACCT0000,148.23,transfer,utilities,Online
+2024-04-16,ACCT0010,201.79,deposit,groceries,Store C
+2024-04-17,ACCT0009,57.42,debit,salary,Store A
+2024-04-18,ACCT0016,-432.1,debit,salary,Store B
+2024-04-19,ACCT0003,463.26,transfer,groceries,Online
+2024-04-20,ACCT0015,139.59,deposit,groceries,Online
+2024-04-21,ACCT0007,316.66,credit,groceries,Online
+2024-04-22,ACCT0009,-399.44,deposit,entertainment,Online
+2024-04-23,ACCT0007,-392.6,credit,utilities,Store C
+2024-04-24,ACCT0002,465.5,transfer,salary,Store B
+2024-04-25,ACCT0018,311.25,transfer,entertainment,Store B
+2024-04-26,ACCT0019,-32.94,transfer,utilities,Store A
+2024-04-27,ACCT0004,229.39,debit,salary,Store C
+2024-04-28,ACCT0012,-216.72,debit,entertainment,Store C
+2024-04-29,ACCT0018,-296.25,debit,utilities,Store A
+2024-04-30,ACCT0017,366.99,deposit,salary,Online
+2024-05-01,ACCT0002,-292.21,transfer,salary,Store A
+2024-05-02,ACCT0010,-274.84,debit,salary,Store B
+2024-05-03,ACCT0007,-138.77,deposit,groceries,Online
+2024-05-04,ACCT0010,3.29,credit,utilities,Store C
+2024-05-05,ACCT0001,-144.8,debit,salary,Store B
+2024-05-06,ACCT0011,341.78,credit,entertainment,Store C
+2024-05-07,ACCT0013,175.94,debit,entertainment,Store C
+2024-05-08,ACCT0016,337.71,credit,salary,Store C
+2024-05-09,ACCT0008,-188.37,deposit,salary,Store B
+2024-05-10,ACCT0007,-68.77,credit,groceries,Store B
+2024-05-11,ACCT0015,-23.0,transfer,groceries,Store B
+2024-05-12,ACCT0004,-496.97,debit,groceries,Store C
+2024-05-13,ACCT0013,173.08,transfer,entertainment,Store B
+2024-05-14,ACCT0001,377.82,transfer,utilities,Store B
+2024-05-15,ACCT0006,-348.51,credit,entertainment,Store C
+2024-05-16,ACCT0008,-86.34,transfer,entertainment,Store C
+2024-05-17,ACCT0017,36.08,transfer,entertainment,Store B
+2024-05-18,ACCT0007,-426.34,deposit,utilities,Online
+2024-05-19,ACCT0010,-327.76,transfer,utilities,Store C
+2024-05-20,ACCT0001,103.97,deposit,groceries,Store B
+2024-05-21,ACCT0005,-197.44,credit,salary,Store A
+2024-05-22,ACCT0001,264.35,credit,groceries,Store A
+2024-05-23,ACCT0008,-389.09,deposit,entertainment,Store B
+2024-05-24,ACCT0013,169.2,credit,salary,Online
+2024-05-25,ACCT0002,-389.78,transfer,groceries,Store C
+2024-05-26,ACCT0014,272.27,debit,utilities,Online
+2024-05-27,ACCT0007,-239.39,credit,utilities,Online
+2024-05-28,ACCT0016,-226.15,credit,utilities,Online
+2024-05-29,ACCT0017,-185.01,transfer,groceries,Store B
