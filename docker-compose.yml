@@ -1,0 +1,48 @@
+# ============================================================================
+# DataForge — docker-compose
+#
+# Services:
+#   pipeline  — runs the data pipeline (default)
+#   jupyter   — dev notebook environment (profile: dev)
+#
+# Usage:
+#   docker compose run --rm pipeline run data/raw/sample.csv --auto
+#   docker compose --profile dev up jupyter
+# ============================================================================
+
+services:
+  pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: dataforge:1.0.0
+    container_name: dataforge-pipeline
+    volumes:
+      - ./data:/app/data
+      - ./exports:/app/exports
+      - ./state:/app/state
+      - ./config:/app/config:ro
+      - ./domains:/app/domains:ro
+    # Default command: run pipeline on sample data in CI mode
+    command: ["run", "data/raw/sample.csv", "--auto"]
+
+  jupyter:
+    profiles: ["dev"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: dataforge:1.0.0
+    container_name: dataforge-jupyter
+    volumes:
+      - ./data:/app/data
+      - ./exports:/app/exports
+      - ./state:/app/state
+      - ./notebooks:/app/notebooks
+      - ./src:/app/src
+    ports:
+      - "8888:8888"
+    # Jupyter isn't in the runtime image; install on the fly for dev
+    command: >
+      sh -c "pip install --user jupyterlab 2>/dev/null || true;
+             jupyter lab --ip=0.0.0.0 --port=8888 --no-browser
+             --NotebookApp.token='' --notebook-dir=/app/notebooks"
