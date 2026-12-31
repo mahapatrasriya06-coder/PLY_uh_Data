@@ -1,0 +1,18 @@
+domain: custom
+display_name: "Custom Domain"
+description: "Template for user-defined domains"
+keywords: []
+patterns: []
+target_metrics: []
+typical_steps:
+  - missing_values
+  - duplicates
+  - type_conversion
+  - outliers
+  - datetime_features
+  - business_rules
+  - data_quality_tests
+business_rules: []
+dashboard_layout:
+  kpis: []
+  charts: []

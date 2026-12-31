@@ -1,0 +1,27 @@
+domain: financial_transactions
+display_name: "Financial Transactions"
+description: "Banking/credit card transactions with amounts, balances, categories"
+keywords: [date, amount, balance, debit, credit, account, transaction, category, merchant, description]
+patterns: [".*_id$", "(amount|balance|debit|credit)", "(account|acct)", "(merchant|description)"]
+target_metrics: [total_spend, net_flow, avg_transaction, savings_rate, category_breakdown]
+typical_steps:
+  - missing_values
+  - duplicates
+  - type_conversion
+  - outliers
+  - datetime_features
+  - categorization
+  - business_rules
+  - data_quality_tests
+business_rules:
+  - column: amount
+    rule: "!= 0"
+    severity: warning
+    message: "Zero-amount transactions may be errors"
+dashboard_layout:
+  kpis: [total_spend, net_flow, avg_transaction, transaction_count]
+  charts:
+    - type: bar
+      x: category
+      y: amount
+      group_by: month

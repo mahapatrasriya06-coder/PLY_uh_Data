@@ -1,0 +1,27 @@
+domain: iot_sensor
+display_name: "IoT Sensor Data"
+description: "Time-series sensor readings with timestamps and measurements"
+keywords: [timestamp, sensor_id, value, temperature, humidity, pressure, reading, measurement]
+patterns: [".*_id$", "(temp|temperature|humidity|pressure)", "(value|reading|measurement)", "(sensor|device)"]
+target_metrics: [avg_reading, min_max_range, anomaly_count, uptime_pct, data_completeness]
+typical_steps:
+  - missing_values
+  - duplicates
+  - type_conversion
+  - interpolation
+  - anomaly_detection
+  - datetime_features
+  - scaling
+  - data_quality_tests
+business_rules:
+  - column: value
+    rule: "not_null"
+    severity: error
+    message: "Sensor readings cannot be null"
+dashboard_layout:
+  kpis: [avg_reading, anomaly_count, uptime_pct, sensor_count]
+  charts:
+    - type: line
+      x: timestamp
+      y: value
+      group_by: sensor_id

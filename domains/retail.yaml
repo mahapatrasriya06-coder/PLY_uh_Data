@@ -1,0 +1,27 @@
+domain: retail_sales
+display_name: "Retail / E-commerce Sales"
+description: "Transactional sales with stores, products, customers"
+keywords: [date, quantity, price, revenue, sales, store, product, customer, order, item, sku]
+patterns: [".*_id$", "(qty|quantity)", "(price|amount|revenue|sales)", "(store|shop|branch)"]
+target_metrics: [revenue, units_sold, avg_order_value, customer_lifetime_value, conversion_rate]
+typical_steps:
+  - missing_values
+  - duplicates
+  - type_conversion
+  - outliers
+  - datetime_features
+  - feature_engineering
+  - scaling
+  - business_rules
+business_rules:
+  - column: quantity
+    rule: ">= 0"
+    severity: error
+    message: "Negative quantity indicates return - should be separate column"
+dashboard_layout:
+  kpis: [total_revenue, total_orders, avg_order_value, unique_customers]
+  charts:
+    - type: line
+      x: date
+      y: revenue
+      group_by: store_id
