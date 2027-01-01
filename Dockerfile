@@ -47,6 +47,7 @@ WORKDIR /app
 COPY --chown=dataforge:dataforge src ./src
 COPY --chown=dataforge:dataforge domains ./domains
 COPY --chown=dataforge:dataforge config ./config
+COPY --chown=dataforge:dataforge data/raw/sample.csv ./data/raw/sample.csv
 RUN mkdir -p /app/data/raw /app/exports/dashboard /app/exports/frontend /app/exports/reports /app/state \
     && chown -R dataforge:dataforge /app
 

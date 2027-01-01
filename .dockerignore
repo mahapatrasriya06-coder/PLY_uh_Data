@@ -17,9 +17,10 @@ venv/
 
 # Data & outputs (mounted as volumes at runtime)
 data/
+!data/raw/sample.csv
 exports/
 state/
-*.log
+
 
 # Dev artifacts
 notebooks/
