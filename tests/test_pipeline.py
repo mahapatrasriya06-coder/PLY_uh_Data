@@ -473,3 +473,21 @@ class TestOutput:
         assert "total_revenue" in html or "total revenue" in html
         assert "duplicates" in html
         assert "retail_sales" in md
+
+
+# ----------------------------------------------------------------------
+# 9. CLI
+# ----------------------------------------------------------------------
+
+class TestCLI:
+    def test_version_without_csv(self):
+        """--version must work without requiring a CSV input file."""
+        from typer.testing import CliRunner
+
+        from pipeline.cli import app
+
+        runner = CliRunner()
+        result = runner.invoke(app, ["--version"])
+        assert result.exit_code == 0, f"Expected exit 0, got {result.exit_code}: {result.output}"
+        assert "DataForge" in result.output
+        assert "v1.0.0" in result.output
