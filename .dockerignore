@@ -16,7 +16,7 @@ build/
 venv/
 
 # Data & outputs (mounted as volumes at runtime)
-data/
+data/*
 !data/raw/sample.csv
 exports/
 state/
