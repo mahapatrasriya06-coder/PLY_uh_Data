@@ -72,6 +72,19 @@ dataforge list-states
 dataforge delete-state pipe_20261215_120000_abc123
 ```
 
+### Web UI (Streamlit)
+
+A browser UI wrapping the same pipeline — upload or pick a CSV, run it, inspect profile/steps/results, and download all outputs:
+
+```bash
+make web-install   # one-time: installs streamlit
+make web           # launch at http://localhost:8501
+# or
+dataforge web --host localhost --port 8501
+```
+
+Features: CSV upload or pick from `data/raw/`, domain override, quality profile tables, step results, KPI cards + timeseries charts (from the frontend JSON export), embedded HTML report, download buttons (Parquet/CSV/JSON/HTML/MD), and a History tab to revisit past runs. Approval always runs in auto mode in the web UI (interactive approval needs the terminal CLI).
+
 ### Outputs
 
 | Directory | Contents |
@@ -89,6 +102,7 @@ dataforge delete-state pipe_20261215_120000_abc123
 |---------|-------------|
 | `analyze FILE` | Profile a CSV — summary panel + column table. Options: `--sample N`, `--output profile.yaml` |
 | `run FILE` | Full pipeline. Options: `--auto`, `--resume ID`, `--domain NAME` |
+| `web` | Launch the Streamlit web UI. Options: `--host`, `--port` |
 | `list-states` | Table of saved pipeline states |
 | `delete-state ID` | Delete a saved state |
 | `--version` / `--verbose` | Global options |

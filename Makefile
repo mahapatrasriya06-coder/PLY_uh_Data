@@ -12,10 +12,12 @@
 #   make run         — run pipeline on sample.csv (auto mode)
 #   make docker-build — build Docker image
 #   make docker-run  — run pipeline in Docker
+#   make web         — launch Streamlit web UI
+#   make web-install — install web UI dependencies
 #   make clean       — remove caches/build artifacts
 # ============================================================================
 
-.PHONY: install test lint format typecheck ci analyze run docker-build docker-run docker-compose-dev clean help
+.PHONY: install test lint format typecheck ci analyze run web web-install docker-build docker-run docker-compose-dev clean help
 
 PYTHON := python
 PYTEST := $(PYTHON) -m pytest
@@ -46,6 +48,12 @@ analyze: ## Analyze the sample CSV
 
 run: ## Run the full pipeline on sample.csv (auto mode)
 	$(PYTHON) -m pipeline.cli run data/raw/sample.csv --auto
+
+web-install: ## Install web UI dependencies (streamlit)
+	$(PYTHON) -m pip install -e ".[web]"
+
+web: ## Launch the Streamlit web UI
+	$(PYTHON) -m streamlit run web/app.py
 
 docker-build: ## Build the Docker image
 	docker build -t dataforge:1.0.0 .

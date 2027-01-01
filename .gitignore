@@ -33,6 +33,12 @@ htmlcov/
 .vscode/
 .idea/
 
+# Web UI uploads
+data/uploads/
+
+# Streamlit
+.streamlit/
+
 # Pipeline artifacts (regenerated on run)
 state/*.yaml
 exports/dashboard/*

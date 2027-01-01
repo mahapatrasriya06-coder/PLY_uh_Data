@@ -169,6 +169,41 @@ def run(
         )
 
 
+@app.command()
+def web(
+    host: str = typer.Option("localhost", "--host", "-h", help="Bind address"),
+    port: int = typer.Option(8501, "--port", "-p", help="Port to serve on"),
+):
+    """Launch the Streamlit web UI."""
+    import subprocess
+    import sys
+
+    # Find project root (walk up from this file until pyproject.toml)
+    project_root = Path(__file__).resolve()
+    for parent in project_root.parents:
+        if (parent / "pyproject.toml").exists():
+            project_root = parent
+            break
+    else:
+        project_root = Path.cwd()
+
+    app_path = project_root / "web" / "app.py"
+    if not app_path.exists():
+        console.print(f"[red]Web app not found: {app_path}[/red]")
+        raise typer.Exit(1)
+
+    console.print(f"[cyan]Starting DataForge web UI at http://{host}:{port} ...[/cyan]")
+    subprocess.run(
+        [
+            sys.executable, "-m", "streamlit", "run", str(app_path),
+            "--server.address", host,
+            "--server.port", str(port),
+            "--server.headless", "true",
+        ],
+        cwd=project_root,
+    )
+
+
 @app.command("list-states")
 def list_states():
     """List saved pipeline states."""
