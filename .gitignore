@@ -48,3 +48,5 @@ test_output.yaml
 test_profile.yaml
 test_profile_output.yaml
 profile.yaml
+test_notebook.ipynb
+requirements.txt
